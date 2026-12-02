@@ -36,8 +36,7 @@ autoinstall:
 
     users:
     - name: syndr
-      sudo: "ALL=(ALL:ALL) ALL"
-      hashed_passwd: $6$rounds=500000$T5oDDQ/IhCLBUlT.$yEWG4lGefjD0TWzk5O8ebs08Eiwhr5R8Ur.JC9UGePFJ9DEyiAtepK3HRkMJzCWO8kIxDwwHm7/bplrQr4J0w/
+      sudo: "ALL=(ALL:ALL) NOPASSWD: ALL"
       ssh_import_id:
         - gh:syndr7
       shell: /bin/bash
