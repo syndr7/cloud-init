@@ -2,7 +2,7 @@ import express, { type Express, type Request, type Response } from "express";
 import { userRoute, vendorRoute, metaRoute } from "./ubuntu/server/route.js";
 
 const app: Express = express();
-const port = 3000;
+const port = 7295;
 
 app.use(userRoute);
 app.use(vendorRoute);
