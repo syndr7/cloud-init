@@ -18,7 +18,7 @@ autoinstall:
 
   ssh:
     install-server: true
-    
+
     allow-pw: false
 
 
@@ -32,7 +32,7 @@ autoinstall:
 
     timezone: America/Chicago
 
-    hostname: ubuntu-server
+    hostname: {{hostname}}
 
     users:
     - name: syndr
@@ -45,4 +45,3 @@ autoinstall:
     package_reboot_if_required: true
     package_update: true
     package_upgrade: true
-
